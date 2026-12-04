@@ -4,7 +4,7 @@ public enum Emotion {
     CALM, //relaxed,clear thinking
     CONFIDENT, //sure about their decision
     EXCITED, //thrilled, maybe rushing
-    FEARFUL, //afraid of losing money
+    REGRETFUL, //afraid of losing money
     ANXIOUS, //worries, nervous
     FOMO, //fear of missing out
 }
